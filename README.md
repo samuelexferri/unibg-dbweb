@@ -10,7 +10,7 @@ Site for the management of apiaries and honey booking written in PHP and MySQL
 
 <s>[beekeeperunibg.altervista.org](https://beekeeperunibg.altervista.org)</s>
 
-![alt text](https://img.shields.io/badge/Language-Italian-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-Italian-informational?style=for-the-badge)
 
 ## Installation
 
