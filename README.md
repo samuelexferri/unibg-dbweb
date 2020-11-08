@@ -1,7 +1,7 @@
 # Database and Web
 
 <p align="center">
-<img src="https://github.com/samuelexferri/unibg-dbweb/blob/master/doc/logo.png" width="1000">
+<img src="https://github.com/samuelexferri/unibg-dbweb/blob/main/doc/logo.png" width="1000">
 </p>
 
 Database and Web project
